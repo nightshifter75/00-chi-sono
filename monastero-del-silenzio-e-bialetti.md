@@ -10,7 +10,7 @@ Il monastero si trova a Montecuccoli, nel Mugello, e accoglie nel suo rifugio ol
 
 ## Perché la Bialetti?
 
-Perché per assaggiare queste miscele volevo lo strumento più semplice e più italiano che ci sia: la **Bialetti Moka Express**.
+Perché per assaggiare queste miscele volevo lo strumento più semplice e più italiano che ci sia: la [Bialetti Moka Express](https://www.bialetti.com/it_it/moka-express.html).
 
 Niente elettronica, niente capsule e niente complicazioni: acqua, caffè, fuoco lento e quel gorgoglio inconfondibile che annuncia che il caffè è pronto. Tre tazze, il tempo giusto per fermarsi un momento e la sensazione che ogni degustazione sia anche un piccolo rito.
 
