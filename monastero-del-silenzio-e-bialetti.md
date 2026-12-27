@@ -34,4 +34,4 @@ Il Monastero salva gli animali, la Bialetti fa il caffè. Whisky e Scooby-Doo ap
 | 4 |         |      |         |       |         |          |             |          |      |
 | 5 |         |      |         |       |         |          |             |          |      |
 
-![Monastero del Silenzio e Bialetti](img/img/monastero-del-silenzio-e-bialetti.jpg)
+![Monastero del Silenzio e Bialetti](img/monastero-del-silenzio-e-bialetti.jpg)
