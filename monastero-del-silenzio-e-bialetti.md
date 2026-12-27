@@ -34,13 +34,4 @@ Il Monastero salva gli animali, la Bialetti fa il caffè. Whisky e Scooby-Doo ap
 | 4 |         |      |         |       |         |          |             |          |      |
 | 5 |         |      |         |       |         |          |             |          |      |
 
-**Domande da farsi a ogni tazzina**
-- Il primo sorso: ti sveglia o ti abbraccia?
-- Resta in bocca a lungo o sparisce subito?
-- La berresti ogni mattina, o è da momento speciale?
-- Con chi la condivideresti — e con quale biscottino? 🍪
-
-## Verdetto finale
-- **La miscela del mattino:** 
-- **La miscela da ospiti:** 
-- **Quella da riordinare:** 
+![Monastero del Silenzio e Bialetti](img/img/monastero-del-silenzio-e-bialetti.jpg)
