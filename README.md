@@ -18,7 +18,7 @@
 - 🖥️ **[Commodore64x PC](https://commodore.net/store/commodore-64x-pc/) con OL 9.9 Minimal Server operativo dal 2025-11-03**
 - 🖥️ **[AMD Ryzen7 su Cooler Master HAF 700](https://www.coolermaster.com/it-it/products/haf-700.html) con OL 9.9 GUI Server operativo dal 2026-12-18**
 - 🎮 **[PS5 Pro](https://www.playstation.com/it-it/ps5/playstation-5-pro-console/) dal 2024-11-07**
-- ⌨️ **[Mega65](https://mega65.org/) dal 2026-02-10**
+- ⌨️ **[Mega65](https://mega65.org/) dal 2026-02-12**
 
 ## La mia strumentazione musicale 🎸
 - **[Makeev Easy Fold Bass Pro 5 (Natural Wood)](https://makeevguitars.com/catalog/195372251333-easy-fold-bass-pro-5) dal 2026-08-30**
