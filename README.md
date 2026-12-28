@@ -8,7 +8,7 @@
 - 🎲 **Dungeon Master dal 1990** 🐉
 - 🤖 **Prodotti Red Hat e Oracle 🐧 RHEL/OL ⚙️ AAP/OLAM dal 1995**
 - 🎬 **Cinefilo e dipendente dalle serie TV** 🎞️
-- ☕ **Alimentato a [caffè](monastero-del-silenzio.e.bialetti.md)** ☕ *(La giornata inizia dopo il primo espresso)*
+- ☕ **Alimentato a [caffè](monastero-del-silenzio-e-bialetti.md)** ☕ *(La giornata inizia dopo il primo espresso)*
 
 ## Il mio setup informatico 🤖
 - 🖥️ **[MacStudio M1 Max](https://support.apple.com/it-it/111900) dal 2026-05-05**
